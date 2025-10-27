@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLive - Online Code Editor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <h1>🚀 CodeLive</h1>
+        </div>
+        <div class="actions">
+            <button id="runBtn" class="btn btn-primary">▶ Run Code</button>
+            <button id="saveBtn" class="btn btn-secondary">💾 Save</button>
+            <button id="clearBtn" class="btn btn-danger">🗑️ Clear</button>
+            <button id="downloadBtn" class="btn btn-success">⬇️ Download</button>
+        </div>
+    </header>
+
+    <!-- Main Editor Container -->
+    <div class="container">
+        <!-- Left Side: Code Editors -->
+        <div class="editors">
+            <!-- HTML Editor -->
+            <div class="editor-panel">
+                <div class="panel-header">
+                    <span class="panel-title">HTML</span>
+                    <button class="toggle-btn" data-target="htmlCode">−</button>
+                </div>
+                <textarea id="htmlCode" class="code-editor" spellcheck="false" placeholder="<!-- Write your HTML here -->"></textarea>
+            </div>
+
+            <!-- CSS Editor -->
+            <div class="editor-panel">
+                <div class="panel-header">
+                    <span class="panel-title">CSS</span>
+                    <button class="toggle-btn" data-target="cssCode">−</button>
+                </div>
+                <textarea id="cssCode" class="code-editor" spellcheck="false" placeholder="/* Write your CSS here */"></textarea>
+            </div>
+
+            <!-- JavaScript Editor -->
+            <div class="editor-panel">
+                <div class="panel-header">
+                    <span class="panel-title">JavaScript</span>
+                    <button class="toggle-btn" data-target="jsCode">−</button>
+                </div>
+                <textarea id="jsCode" class="code-editor" spellcheck="false" placeholder="// Write your JavaScript here"></textarea>
+            </div>
+        </div>
+
+        <!-- Right Side: Output Panel -->
+        <div class="output-container">
+            <div class="panel-header">
+                <span class="panel-title">Output</span>
+                <button id="refreshOutput" class="btn-icon">🔄</button>
+            </div>
+            <iframe id="output" sandbox="allow-scripts allow-modals allow-forms allow-popups allow-same-origin"></iframe>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
